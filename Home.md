@@ -5,7 +5,7 @@ En esta práctica se busca comprender la configuración y operación de los pine
 * Raspberry Pi 4 con sistema operativo Raspbian.
 * Python 3 con la biblioteca RPi.GPIO.
 * Display de 7 segmentos (ánodo común).
-* Resistencias (220Ω – 330Ω) para limitar corriente.
+* Resistencias (10kΩ) para limitar corriente.
 * Protoboard y cables de conexión.
 
 ### Elementos que garantizan los resultados
