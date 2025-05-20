@@ -1,4 +1,4 @@
-
+# Introducción:
 En esta práctica se busca comprender la configuración y operación de los pines GPIO de una Raspberry Pi al utilizarlos como salidas digitales. Para ello, se diseñará un sistema que cuente de 0 a F (en hexadecimal) utilizando un display de 7 segmentos (ánodo común), el cual se actualizará cada segundo. Este sistema requiere definir al menos siete pines GPIO como salidas digitales, cada uno conectado a un segmento del display (a, b, c, d, e, f, g).
 
 ### Herramientas utilizadas
